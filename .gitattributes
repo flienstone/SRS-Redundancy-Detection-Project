@@ -1,0 +1,19 @@
+# Normalize all text files
+* text=auto
+
+# Force LF endings for source code
+*.py text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+
+# Allow binary files to keep their format
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.csv text eol=lf
